@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Karate Champ",
+  "system": "Arcade",
+  "type": "recomp",
+  "project": "karate-champ-native",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "region": "USA",
+    "revision": "kchamp"
+  },
+  "toolchain": "cps2recomp Z80 decoder",
+  "approach": "Generates static dispatch tables for both Z80 programs and compiles an SDL3 Linux host.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "cps2recomp",
+      "url": "https://github.com/tmcleroy/cps2recomp"
+    }
+  ],
+  "notes": "Tested in training and combat. Fallback paths remain available for unsupported instructions."
+}
